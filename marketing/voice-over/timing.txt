@@ -1,0 +1,35 @@
+Phrase,Timing
+"L'accroche : Tbarkellah 3andek l'activité commerciale dyalkom harka, walakin nta katbqa merroun...",00:00 - 00:05
+"Le problème : Chkon khalles, men ma khallesch, w ch-hal baqi 3lih...",00:05 - 00:09
+"La finance : Men jiha khra, ch-hal nta hattiti f sel3a, w ch-hal mazal 3lik...",00:09 - 00:13
+La frustration : Zidek la gestion de facturation... ma3andekch taqarir wadha.,00:13 - 00:17
+La solution : Nsa hadchi kollen m3a le système PilotCommerce.,00:17 - 00:22
+"Accessibilité : Consultable men PC w portable, weqtma bghiti w mnin ma bghiti.",00:22 - 00:26
+"Fonctionnalités : Gestion de flux, actualisation stock, gestion d'alerte.",00:26 - 00:33
+Temps réel : Les états dyal kol client w fournisseur 3andek en temps réel.,00:33 - 00:37
+Reporting : Génération factures... pour t’aider à la décision.,00:37 - 00:43
+Adaptabilité : Le système qabel l’adaptation 3la hsab le domaine dyalk.,00:43 - 00:47
+Appel à l'action : Twasel m3ana bach t-jerbo gratuitement w thkem.,00:47 - 00:50
+
+
+scene 1 et 2 :
+00:0 Tbarkellah 3andek l'activité commerciale dyalkom harka,
+00:02 scene 2 bonne homme
+00:03 icone 1 mrwn stock
+00:05 icone 2 sda3 khlas
+00:07 icone 3 : gestion d approvisionnement
+00:10 getsion facturation et paiement
+00:12 pas de rapport visule clair
+
+
+part system :
+00:27 actualisation automatiqued de stock mvmnt de stock image
+00:29 gestion d alertes image
+00: 31 les etats clients
+00:33: les etas fournisseur
+00:34: facturation image
+00:36: recu paiement
+00:38: systeme de reporting
+00:47: twasl m3ana
+
+est ce possible entre 39 et 42 pas seulement suivre mais aussi pour t'aider à la décision. de faire quelque visuel qui correspand
